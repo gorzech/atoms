@@ -2,8 +2,8 @@
 
 Physics-informed robotics and AI for tough environments.
 
-We are a research group at LUT University in Lahti, Finland. We build physics-based models and real-time simulations of machines, and use them for AI and robotics. The machines our partners build are expensive to prototype and hard to control without good models. Our methods help to make design, autonomy and lifecycle decisions earlier and with more confidence.
+We are a research group at LUT University in Lahti, Finland. We work on robotics and automation for heavy machines in tough environments, starting from the physics of the machine itself. We model the machine, simulate it in real time, estimate its state, control it and follow its life. Our tools are physics-based models, observers, virtual sensors and digital twins, updated with measurements from the machine. We use them to build better machines, sharper controllers and more sustainable life cycles.
 
-We work on non-road mobile machinery (forestry, mining, lifting, heavy industry), hydraulically driven systems, and robotics and automation solutions.
+Language models are useful to us where they help with these tasks: to explain what the machine is doing, interpret its data and assist the people who design and operate it. This is our take on Physical AI: it starts from the machine.
 
 We are open to visits, talks, invitations and collaboration with companies.
